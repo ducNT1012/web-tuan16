@@ -1,0 +1,8 @@
+/* Màu nhận diện chung */
+body{font-size:16px;color:#24323d}
+h1,h2{color:#0f4c5c;font-weight:700}
+.btn-primary{background:#0f4c5c;border-color:#0f4c5c}
+.btn-primary:hover,.btn-primary:focus{background:#0a3540;border-color:#0a3540}
+main{padding-bottom:40px}
+.tab-content{padding-top:20px}
+table{white-space:nowrap}

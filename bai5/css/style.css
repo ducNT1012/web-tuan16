@@ -1,0 +1,16 @@
+/* Màu nhận diện chung */
+body{font-size:16px;color:#24323d}
+h1,h2{color:#0f4c5c;font-weight:700}
+.btn-primary{background:#0f4c5c;border-color:#0f4c5c}
+.btn-primary:hover,.btn-primary:focus{background:#0a3540;border-color:#0a3540}
+main{padding-bottom:40px}
+.navbar{margin:0;border-radius:0;background:#17112b}
+main{padding:0}
+section{padding-top:56px;padding-bottom:56px}
+.hero{background:#17112b url(../img/banner.jpg) center bottom/100% 130px no-repeat;color:#fff;padding:60px 0 160px}
+.hero h1{color:#fff}
+.member{width:180px}
+figure{margin-bottom:24px}
+.dark{background:#241a40;color:#fff}
+.dark h2{color:#f2b134}
+footer{background:#17112b;color:#ddd;padding:24px}

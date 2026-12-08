@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sóng Đêm - Live tour</title>
+  <!-- Bootstrap nạp trước, style.css nạp sau để ghi đè -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-inverse" aria-label="Điều hướng chính">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#menu" aria-expanded="false" aria-label="Mở menu">
+          <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="#">Sóng Đêm</a>
+      </div>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="nav navbar-nav">
+          <li><a href="#home">Trang chủ</a></li>
+          <li><a href="#band">Ban nhạc</a></li>
+          <li><a href="#tour">Lịch diễn</a></li>
+          <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main>
+    <header id="home" class="hero text-center">
+      <div class="container">
+        <h1>Sóng Đêm live tour 2027</h1>
+        <p class="lead">Ba thành phố, ba đêm nhạc indie.</p>
+        <a href="#tour" class="btn btn-warning btn-lg">Xem lịch diễn</a>
+      </div>
+    </header>
+    <section id="band" class="container text-center">
+      <h2>Ban nhạc</h2>
+      <div class="row">
+        <figure class="col-sm-4"><img src="img/trang.png" class="img-circle img-responsive center-block member" alt="Chân dung minh họa Minh Anh"><figcaption><strong>Thuỳ Trang</strong><br>Hát chính</figcaption></figure>
+        <figure class="col-sm-4"><img src="img/duc.jpg" class="img-circle img-responsive center-block member" alt="Chân dung minh họa Quốc Huy"><figcaption><strong>Thanh Đức</strong><br>Guitar</figcaption></figure>
+        <figure class="col-sm-4"><img src="img/ff.png" class="img-circle img-responsive center-block member" alt="Chân dung minh họa Thu Trang"><figcaption><strong>Duy Đại</strong><br>Trống</figcaption></figure>
+      </div>
+    </section>
+    <section id="tour" class="dark">
+      <div class="container">
+        <h2>Lịch diễn</h2>
+        <div class="table-responsive"><table class="table">
+          <thead><tr><th scope="col">Ngày</th><th scope="col">Địa điểm</th><th scope="col">Số vé</th><th scope="col">Đặt vé</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">16/01/2027</th><td>Hà Nội</td><td>200</td><td><a href="#contact" class="btn btn-primary btn-sm">Đặt vé</a></td></tr>
+          <tr><th scope="row">30/01/2027</th><td>Đà Nẵng</td><td>150</td><td><a href="#contact" class="btn btn-primary btn-sm">Đặt vé</a></td></tr>
+          <tr><th scope="row">13/02/2027</th><td>TP. Hồ Chí Minh</td><td>300</td><td><a href="#contact" class="btn btn-primary btn-sm">Đặt vé</a></td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </section>
+    <section id="contact" class="container">
+      <h2 class="text-center">Liên hệ đặt vé</h2>
+      <div class="row">
+        <ul class="list-unstyled col-sm-4">
+          <li><span class="glyphicon glyphicon-map-marker" aria-hidden="true"></span> Hà Nội, Việt Nam</li>
+          <li><span class="glyphicon glyphicon-envelope" aria-hidden="true"></span> ve@songdem.example</li>
+        </ul>
+        <form class="col-sm-8" id="f">
+          <div class="form-group"><label for="n">Họ tên</label><input id="n" class="form-control" required></div>
+          <div class="form-group"><label for="e">Email</label><input id="e" type="email" class="form-control" required></div>
+          <div class="form-group"><label for="m">Lời nhắn</label><textarea id="m" rows="3" class="form-control" required></textarea></div>
+          <button type="submit" class="btn btn-primary">Gửi liên hệ</button>
+          <p id="ok" class="text-success" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="text-center"><p>&copy; 2026 Sóng Đêm. Sự kiện giả định phục vụ học tập.</p></footer>
+  <!-- jQuery phải nạp trước Bootstrap JS -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script>
+    // Đóng menu di động sau khi chọn mục
+    $('#menu a').on('click', function () { $('#menu').collapse('hide'); });
+    $('#f').on('submit', function (e) { e.preventDefault(); $('#ok').text('Đã kiểm tra hợp lệ (bản demo chưa gửi dữ liệu).'); });
+  </script>
+</body>
+</html>

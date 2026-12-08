@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danh mục sản phẩm</title>
+  <!-- Bootstrap nạp trước, style.css nạp sau để ghi đè -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1 class="text-center">Danh mục sản phẩm</h1>
+    <!-- xs 1 cột, sm 2, md 3, lg 4 -->
+    <div class="row g-3 products">
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        <article class="card">
+          <img src="img/lap top.jpg" class="img-fluid card-img-top" width="600" height="450" alt="Laptop học tập">
+          <div class="card-body">
+            <h2>Laptop học tập</h2>
+            <p class="price">12.990.000đ</p>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#sp" data-name="Laptop học tập" data-desc="Màn hình 14 inch, RAM 16GB, SSD 512GB." aria-label="Chi tiết Laptop học tập"><i class="bi bi-info-circle" aria-hidden="true"></i> Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        <article class="card">
+          <img src="img/chuot.jpg" class="img-fluid card-img-top" width="600" height="450" alt="Chuột không dây">
+          <div class="card-body">
+            <h2>Chuột không dây</h2>
+            <p class="price">250.000đ</p>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#sp" data-name="Chuột không dây" data-desc="Kết nối 2.4GHz, pin dùng khoảng 12 tháng." aria-label="Chi tiết Chuột không dây"><i class="bi bi-info-circle" aria-hidden="true"></i> Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        <article class="card">
+          <img src="img/ban phim.jpg" class="img-fluid card-img-top" width="600" height="450" alt="Bàn phím cơ">
+          <div class="card-body">
+            <h2>Bàn phím cơ</h2>
+            <p class="price">890.000đ</p>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#sp" data-name="Bàn phím cơ" data-desc="Switch êm, đèn nền, kết nối USB-C." aria-label="Chi tiết Bàn phím cơ"><i class="bi bi-info-circle" aria-hidden="true"></i> Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        <article class="card">
+          <img src="img/tai nghe.jpg" class="img-fluid card-img-top" width="600" height="450" alt="Tai nghe">
+          <div class="card-body">
+            <h2>Tai nghe</h2>
+            <p class="price">650.000đ</p>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#sp" data-name="Tai nghe" data-desc="Chụp tai, có micro, đệm mềm." aria-label="Chi tiết Tai nghe"><i class="bi bi-info-circle" aria-hidden="true"></i> Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        <article class="card">
+          <img src="img/man hinh.jpg" class="img-fluid card-img-top" width="600" height="450" alt="Màn hình 24 inch">
+          <div class="card-body">
+            <h2>Màn hình 24 inch</h2>
+            <p class="price">2.790.000đ</p>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#sp" data-name="Màn hình 24 inch" data-desc="Tấm nền IPS, độ phân giải Full HD." aria-label="Chi tiết Màn hình 24 inch"><i class="bi bi-info-circle" aria-hidden="true"></i> Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        <article class="card">
+          <img src="img/UB.webp" class="img-fluid card-img-top" width="600" height="450" alt="USB 64GB">
+          <div class="card-body">
+            <h2>USB 64GB</h2>
+            <p class="price">150.000đ</p>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#sp" data-name="USB 64GB" data-desc="Chuẩn USB 3.2, vỏ kim loại." aria-label="Chi tiết USB 64GB"><i class="bi bi-info-circle" aria-hidden="true"></i> Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        <article class="card">
+          <img src="img/web cam.jpg" class="img-fluid card-img-top" width="600" height="450" alt="Webcam Full HD">
+          <div class="card-body">
+            <h2>Webcam Full HD</h2>
+            <p class="price">520.000đ</p>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#sp" data-name="Webcam Full HD" data-desc="Quay 1080p, tích hợp micro." aria-label="Chi tiết Webcam Full HD"><i class="bi bi-info-circle" aria-hidden="true"></i> Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        <article class="card">
+          <img src="img/loa.jpg" class="img-fluid card-img-top" width="600" height="450" alt="Loa bluetooth">
+          <div class="card-body">
+            <h2>Loa bluetooth</h2>
+            <p class="price">430.000đ</p>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#sp" data-name="Loa bluetooth" data-desc="Nhỏ gọn, pin khoảng 8 giờ." aria-label="Chi tiết Loa bluetooth"><i class="bi bi-info-circle" aria-hidden="true"></i> Chi tiết</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+  <!-- Hộp thoại -->
+  <div class="modal fade" id="sp" tabindex="-1" role="dialog" aria-labelledby="spT">
+    <div class="modal-dialog" role="document"><div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title fs-5" id="spT">Sản phẩm</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+      </div>
+      <div class="modal-body"><p id="mota"></p></div>
+      <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button></div>
+    </div></div>
+  </div>
+
+  <!-- Bootstrap 5: một tệp bundle, không cần jQuery -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // JavaScript thuần thay cho jQuery
+    document.getElementById('sp').addEventListener('show.bs.modal', function (e) {
+      var b = e.relatedTarget;
+      document.getElementById('spT').textContent = b.dataset.name;
+      document.getElementById('mota').textContent = b.dataset.desc;
+    });
+  </script>
+</body>
+</html>

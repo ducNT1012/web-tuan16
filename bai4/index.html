@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danh mục sản phẩm</title>
+  <!-- Bootstrap nạp trước, style.css nạp sau để ghi đè -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1 class="text-center">Danh mục sản phẩm</h1>
+    <!-- xs 1 cột, sm 2, md 3, lg 4 -->
+    <div class="row products">
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <article class="thumbnail">
+          <img src="img/lap top.jpg" class="img-responsive" width="600" height="450" alt="Laptop học tập">
+          <div class="caption">
+            <h2>Laptop học tập</h2>
+            <p class="price">12.990.000đ</p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#sp" data-name="Laptop học tập" data-desc="Màn hình 14 inch, RAM 16GB, SSD 512GB." aria-label="Chi tiết Laptop học tập">Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <article class="thumbnail">
+          <img src="img/chuot.jpg" class="img-responsive" width="600" height="450" alt="Chuột không dây">
+          <div class="caption">
+            <h2>Chuột không dây</h2>
+            <p class="price">250.000đ</p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#sp" data-name="Chuột không dây" data-desc="Kết nối 2.4GHz, pin dùng khoảng 12 tháng." aria-label="Chi tiết Chuột không dây">Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <article class="thumbnail">
+          <img src="img/ban phim.jpg" class="img-responsive" width="600" height="450" alt="Bàn phím cơ">
+          <div class="caption">
+            <h2>Bàn phím cơ</h2>
+            <p class="price">890.000đ</p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#sp" data-name="Bàn phím cơ" data-desc="Switch êm, đèn nền, kết nối USB-C." aria-label="Chi tiết Bàn phím cơ">Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <article class="thumbnail">
+          <img src="img/tai nghe.jpg" class="img-responsive" width="600" height="450" alt="Tai nghe">
+          <div class="caption">
+            <h2>Tai nghe</h2>
+            <p class="price">650.000đ</p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#sp" data-name="Tai nghe" data-desc="Chụp tai, có micro, đệm mềm." aria-label="Chi tiết Tai nghe">Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <article class="thumbnail">
+          <img src="img/man hinh.jpg" class="img-responsive" width="600" height="450" alt="Màn hình 24 inch">
+          <div class="caption">
+            <h2>Màn hình 24 inch</h2>
+            <p class="price">2.790.000đ</p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#sp" data-name="Màn hình 24 inch" data-desc="Tấm nền IPS, độ phân giải Full HD." aria-label="Chi tiết Màn hình 24 inch">Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <article class="thumbnail">
+          <img src="img/UB.webp" class="img-responsive" width="600" height="450" alt="USB 64GB">
+          <div class="caption">
+            <h2>USB 64GB</h2>
+            <p class="price">150.000đ</p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#sp" data-name="USB 64GB" data-desc="Chuẩn USB 3.2, vỏ kim loại." aria-label="Chi tiết USB 64GB">Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <article class="thumbnail">
+          <img src="img/web cam.jpg" class="img-responsive" width="600" height="450" alt="Webcam Full HD">
+          <div class="caption">
+            <h2>Webcam Full HD</h2>
+            <p class="price">520.000đ</p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#sp" data-name="Webcam Full HD" data-desc="Quay 1080p, tích hợp micro." aria-label="Chi tiết Webcam Full HD">Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <article class="thumbnail">
+          <img src="img/loa.jpg" class="img-responsive" width="600" height="450" alt="Loa bluetooth">
+          <div class="caption">
+            <h2>Loa bluetooth</h2>
+            <p class="price">430.000đ</p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#sp" data-name="Loa bluetooth" data-desc="Nhỏ gọn, pin khoảng 8 giờ." aria-label="Chi tiết Loa bluetooth">Chi tiết</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+  <!-- Hộp thoại -->
+  <div class="modal fade" id="sp" tabindex="-1" role="dialog" aria-labelledby="spT">
+    <div class="modal-dialog" role="document"><div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Đóng"><span aria-hidden="true">&times;</span></button>
+        <h4 class="modal-title" id="spT">Sản phẩm</h4>
+      </div>
+      <div class="modal-body"><p id="mota"></p></div>
+      <div class="modal-footer"><button type="button" class="btn btn-default" data-dismiss="modal">Đóng</button></div>
+    </div></div>
+  </div>
+
+  <!-- jQuery phải nạp trước Bootstrap JS -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script>
+    // Một modal dùng chung: lấy tên và mô tả từ nút được nhấn
+    $('#sp').on('show.bs.modal', function (e) {
+      var b = $(e.relatedTarget);
+      $('#spT').text(b.data('name'));
+      $('#mota').text(b.data('desc'));
+    });
+  </script>
+</body>
+</html>
